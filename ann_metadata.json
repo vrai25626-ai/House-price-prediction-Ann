@@ -1,0 +1,13 @@
+{
+  "epochs_completed": 92,
+  "mae_in_rupees": 3031706.3368135015,
+  "rmse_in_rupees": 6570862.416318109,
+  "r2": 0.6430209061450971,
+  "input_features": [
+    "area",
+    "bedrooms",
+    "bathrooms",
+    "location"
+  ],
+  "target": "log1p(price)"
+}

@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+joblib
+streamlit
+tensorflow-macos==2.16.2
+matplotlib

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.metals/
+.DS_Store
